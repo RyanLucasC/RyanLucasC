@@ -121,6 +121,8 @@ STACK = [
     ("Git", "git", False),
     ("pytest", "pytest", False),
     ("GitHub Actions", "githubactions", False),
+    ("HTML", "html5", False),
+    ("CSS", "css3", False),
     ("Astro", "astro", True),
     ("Tailwind CSS", "tailwindcss", False),
     ("Claude", "claude", False),

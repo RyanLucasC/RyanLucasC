@@ -59,6 +59,8 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 <img src="assets/stack/git.svg" height="40" alt="Git"/>
 <img src="assets/stack/pytest.svg" height="40" alt="pytest"/>
 <img src="assets/stack/github-actions.svg" height="40" alt="GitHub Actions"/>
+<img src="assets/stack/html.svg" height="40" alt="HTML"/>
+<img src="assets/stack/css.svg" height="40" alt="CSS"/>
 <img src="assets/stack/astro.svg" height="40" alt="Astro"/>
 <img src="assets/stack/tailwind-css.svg" height="40" alt="Tailwind CSS"/>
 <img src="assets/stack/claude.svg" height="40" alt="Claude"/>
