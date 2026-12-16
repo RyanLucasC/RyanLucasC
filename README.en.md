@@ -29,7 +29,6 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 
 - **RR Transportes e Terraplanagem** · I work in operations and built the fleet management ERP the company runs today
 - **Main - Soluções em Software** · internship in Sales and as a Project Assistant
-- **Undergraduate research (PIBIC) at UEM** · Item Response Theory (IRT) and AI
 - **Cloud Native Maringá (CNCF)** · co-organizer of the local community, bringing cloud events to UEM starting in 2027
 - **AWS Certified Cloud Practitioner** · preparing
 
