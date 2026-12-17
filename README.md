@@ -23,7 +23,7 @@
 
 </div>
 
-Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**, cloud e IA. Desenvolvo com agentes de IA (Claude Code e Antigravity) e reviso, testo e coloco em produção o que construo.
+Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**, cloud e IA.
 
 ## Agora
 

@@ -23,7 +23,7 @@
 
 </div>
 
-Software Engineering student at UEM (State University of Maringá, Brazil), focused on **Data Engineering**, cloud and AI. I build with AI coding agents (Claude Code and Antigravity), and I review, test and ship what I build.
+Software Engineering student at UEM (State University of Maringá, Brazil), focused on **Data Engineering**, cloud and AI.
 
 ## Now
 
