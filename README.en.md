@@ -23,7 +23,7 @@
 
 </div>
 
-Software Engineering student at UEM (State University of Maringá, Brazil), focused on **Data Engineering**, cloud and AI.
+Software Engineering student at UEM (State University of Maringá, Brazil), focused on **Data Engineering**, cloud and AI. I build with AI coding agents (Claude Code and Antigravity), and I review, test and ship what I build.
 
 ## Now
 
@@ -35,37 +35,54 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 ## Projects
 
 **Logistics ERP** · in production at RR Transportes e Terraplanagem
-<br/>The trucking company had no real control over the money coming in and going out: 9 trucks and about 85 trips a month tracked in spreadsheets, paper and WhatsApp. I built the system that now runs trips, costs and freight, with a dashboard for the manager and an app for drivers that works offline.
-<br/>**Outcome:** the finance team's payday review dropped from 8 to 3 hours, or 62.5% less time.
-<br/><sub>FastAPI · SQLite · offline PWA · tests with pytest and Playwright · CI on GitHub Actions · Linux VPS with nginx and HTTPS</sub>
+<br/>The trucking company tracked trips, costs and freight in spreadsheets, paper and WhatsApp. I built and put into production the system that replaced all of it: the manager follows the operation on a dashboard and drivers log data from their phones, even without signal.
+<br/>**Outcome:** closing the books dropped from 8 to 3 hours, or 62.5% less time.
+<br/><sub>Python · FastAPI · SQLite · JavaScript · Tailwind CSS · tests with pytest and Playwright on GitHub Actions · Linux with nginx</sub>
 
 <p><a href="https://ryanlucascardoso.pages.dev/en/erp/"><img src="assets/buttons/screens-en.svg" height="34" alt="See the case study"/></a></p>
 
-**Portfolio** · resume as code
-<br/>Bilingual website and one-page PDF resume generated from a single data file. The build blocks publishing if it finds sensitive data. No JavaScript, 100 on Lighthouse.
+**OrqSpace** · personal project, in production
+<br/>A productivity app that brings tasks, habits, finances, calendar and notes together, with Orq, an AI assistant. Built with AI coding agents. It connects to Claude, syncs both ways with Google Calendar and works offline, with more than 580 automated tests.
+<br/><sub>JavaScript · Cloudflare Workers · PWA · built with Claude Code and Antigravity</sub>
+
+<p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-en.svg" height="34" alt="Open OrqSpace"/></a></p>
+
+**This portfolio** · resume as code
+<br/>Bilingual website and one-page PDF resume generated from a single data file; the build blocks publishing if it finds sensitive data. It includes Vega, an AI assistant that answers questions about my resume. Strict CSP, and all content works even without JavaScript.
+<br/><sub>Astro · Tailwind CSS · Cloudflare · Workers AI</sub>
 
 <p><a href="https://ryanlucascardoso.pages.dev/en/"><img src="assets/buttons/site-en.svg" height="34" alt="Visit the site"/></a> <a href="https://github.com/RyanLucasC/ryanlucas-portfolio"><img src="assets/buttons/code-en.svg" height="34" alt="See the code"/></a></p>
 
-## Stack
+## Tech stack
 
 <p>
 <img src="assets/stack/python.svg" height="40" alt="Python"/>
-<img src="assets/stack/sql.svg" height="40" alt="SQL"/>
 <img src="assets/stack/javascript.svg" height="40" alt="JavaScript"/>
+<img src="assets/stack/sql.svg" height="40" alt="SQL"/>
 <img src="assets/stack/fastapi.svg" height="40" alt="FastAPI"/>
 <img src="assets/stack/sqlite.svg" height="40" alt="SQLite"/>
-<img src="assets/stack/linux.svg" height="40" alt="Linux"/>
-<img src="assets/stack/git.svg" height="40" alt="Git"/>
-<img src="assets/stack/pytest.svg" height="40" alt="pytest"/>
-<img src="assets/stack/github-actions.svg" height="40" alt="GitHub Actions"/>
 <img src="assets/stack/html.svg" height="40" alt="HTML"/>
 <img src="assets/stack/css.svg" height="40" alt="CSS"/>
-<img src="assets/stack/astro.svg" height="40" alt="Astro"/>
 <img src="assets/stack/tailwind-css.svg" height="40" alt="Tailwind CSS"/>
-<img src="assets/stack/claude.svg" height="40" alt="Claude"/>
-<img src="assets/stack/gemini.svg" height="40" alt="Gemini"/>
+<img src="assets/stack/astro.svg" height="40" alt="Astro"/>
+<img src="assets/stack/pwa.svg" height="40" alt="PWA"/>
+<img src="assets/stack/linux.svg" height="40" alt="Linux"/>
+<img src="assets/stack/nginx.svg" height="40" alt="nginx"/>
+<img src="assets/stack/cloudflare.svg" height="40" alt="Cloudflare"/>
+<img src="assets/stack/git.svg" height="40" alt="Git"/>
+<img src="assets/stack/pytest.svg" height="40" alt="pytest"/>
+<img src="assets/stack/playwright.svg" height="40" alt="Playwright"/>
+<img src="assets/stack/github-actions.svg" height="40" alt="GitHub Actions"/>
+</p>
+
+**AI** · in the product and in how I build
+
+<p>
+<img src="assets/stack/workers-ai.svg" height="40" alt="Workers AI"/>
+<img src="assets/stack/llm-apis.svg" height="40" alt="LLM APIs"/>
+<img src="assets/stack/claude-code.svg" height="40" alt="Claude Code"/>
 <img src="assets/stack/antigravity.svg" height="40" alt="Antigravity"/>
-<img src="assets/stack/deepseek.svg" height="40" alt="DeepSeek"/>
+<img src="assets/stack/coding-agents.svg" height="40" alt="Coding agents"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>

@@ -16,6 +16,7 @@ texto #e6edf3 / #c9d1d9 / #8b949e · acento #ab7df8 (uso pontual)
 from __future__ import annotations
 
 import re
+import unicodedata
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -75,7 +76,7 @@ def button(label: str, *, active: bool = False, icon: str = "arrow", accent: boo
     label_x = escape(label)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{label_x}">
   <title>{label_x}</title>
-  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="8" fill="{bg}" stroke="{stroke}" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="{h / 2}" fill="{bg}" stroke="{stroke}" stroke-width="1.5"/>
   <text x="{pad}" y="21.5" fill="{fg}" font-family="{FONT}" font-size="13" font-weight="600">{label_x}</text>
   <path d="{d}" fill="none" stroke="{fg}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
@@ -105,6 +106,8 @@ BUTTONS = {
     "screens-en": ("See the case study", False, "external"),
     "site-en": ("Visit the site", False, "external"),
     "code-en": ("See the code", False, "external"),
+    "orqspace-pt": ("Abrir o OrqSpace", False, "external"),
+    "orqspace-en": ("Open OrqSpace", False, "external"),
 }
 
 
@@ -113,22 +116,31 @@ BUTTONS = {
 # nome exibido, arquivo do ícone, monocromático (para logos escuros no fundo escuro)
 STACK = [
     ("Python", "python", False),
-    ("SQL", None, False),
     ("JavaScript", "javascript", False),
+    ("SQL", None, False),
     ("FastAPI", "fastapi", False),
     ("SQLite", "sqlite", False),
-    ("Linux", "linux", True),
-    ("Git", "git", False),
-    ("pytest", "pytest", False),
-    ("GitHub Actions", "githubactions", False),
     ("HTML", "html5", False),
     ("CSS", "css3", False),
-    ("Astro", "astro", True),
     ("Tailwind CSS", "tailwindcss", False),
-    ("Claude", "claude", False),
-    ("Gemini", "gemini", False),
-    ("Antigravity", "antigravity", False),
-    ("DeepSeek", "deepseek", False),
+    ("Astro", "astro", True),
+    ("PWA", None, False),
+    ("Linux", "linux", True),
+    ("nginx", None, False),
+    ("Cloudflare", None, False),
+    ("Git", "git", False),
+    ("pytest", "pytest", False),
+    ("Playwright", None, False),
+    ("GitHub Actions", "githubactions", False),
+]
+
+# IA: a que vai dentro dos produtos e a que uso para construir. Rótulos por idioma.
+AI_STACK = [
+    ({"pt": "Workers AI", "en": "Workers AI"}, None, False),
+    ({"pt": "APIs de LLM", "en": "LLM APIs"}, None, False),
+    ({"pt": "Claude Code", "en": "Claude Code"}, "claude", False),
+    ({"pt": "Antigravity", "en": "Antigravity"}, "antigravity", False),
+    ({"pt": "Agentes de código", "en": "Coding agents"}, None, False),
 ]
 
 
@@ -142,29 +154,28 @@ def icon_inner(name: str) -> tuple[str, str]:
 
 def stack_tile(label: str, icon: str | None, mono: bool) -> str:
     h = 40
-    w = 140
     label_x = escape(label)
     if icon:
         vb, inner = icon_inner(icon)
         fill = f' fill="{TEXT}"' if mono else ""
-        glyph = f'<svg x="12" y="10" width="20" height="20" viewBox="{vb}"{fill}>{inner}</svg>'
+        glyph = f'<svg x="14" y="10" width="20" height="20" viewBox="{vb}"{fill}>{inner}</svg>'
+        text_x = 42
     else:
-        # sem logotipo oficial: um monograma neutro, em vez de inventar uma marca
-        glyph = (
-            f'<rect x="12" y="10" width="20" height="20" rx="5" fill="none" stroke="{MUTED}" stroke-width="1.4"/>'
-            f'<text x="22" y="24" text-anchor="middle" fill="{MUTED}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="700">&lt;/&gt;</text>'
-        )
+        glyph = ""
+        text_x = 18
+    w = round(text_x + text_width(label) + 18)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{label_x}">
   <title>{label_x}</title>
-  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="8" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1.5"/>
+  <rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="{h / 2}" fill="{SURFACE}" stroke="{BORDER}" stroke-width="1.5"/>
   {glyph}
-  <text x="42" y="25" fill="{TEXT}" font-family="{FONT}" font-size="13" font-weight="600">{label_x}</text>
+  <text x="{text_x}" y="25" fill="{TEXT}" font-family="{FONT}" font-size="13" font-weight="600">{label_x}</text>
 </svg>
 """
 
 
 def slug(label: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+    plain = unicodedata.normalize("NFKD", label).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-")
 
 
 def main() -> None:
@@ -173,6 +184,9 @@ def main() -> None:
         write(ASSETS / "buttons" / f"{name}.svg", button(label, active=active, icon=icon, accent=accent))
     for label, icon, mono in STACK:
         write(ASSETS / "stack" / f"{slug(label)}.svg", stack_tile(label, icon, mono))
+    for labels, icon, mono in AI_STACK:
+        for label in set(labels.values()):
+            write(ASSETS / "stack" / f"{slug(label)}.svg", stack_tile(label, icon, mono))
     print("ok: botões e stack gerados")
 
 
