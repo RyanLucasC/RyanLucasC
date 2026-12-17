@@ -134,13 +134,12 @@ STACK = [
     ("GitHub Actions", "githubactions", False),
 ]
 
-# IA: a que vai dentro dos produtos e a que uso para construir. Rótulos por idioma.
+# IA: a que vai dentro dos produtos e as ferramentas com que desenvolvo. Rótulos por idioma.
 AI_STACK = [
     ({"pt": "Workers AI", "en": "Workers AI"}, None, False),
     ({"pt": "APIs de LLM", "en": "LLM APIs"}, None, False),
     ({"pt": "Claude Code", "en": "Claude Code"}, "claude", False),
     ({"pt": "Antigravity", "en": "Antigravity"}, "antigravity", False),
-    ({"pt": "Agentes de código", "en": "Coding agents"}, None, False),
 ]
 
 

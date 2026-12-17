@@ -42,8 +42,8 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 <p><a href="https://ryanlucascardoso.pages.dev/erp/"><img src="assets/buttons/screens-pt.svg" height="34" alt="Ver o estudo de caso"/></a></p>
 
 **OrqSpace** · projeto pessoal, em produção
-<br/>App de produtividade que reúne tarefas, hábitos, finanças, agenda e notas, com o Orq, um assistente de IA. Construído com agentes de IA. Conecta com o Claude, sincroniza nos dois sentidos com o Google Agenda e funciona sem internet, com mais de 580 testes automatizados.
-<br/><sub>JavaScript · Cloudflare Workers · PWA · construído com Claude Code e Antigravity</sub>
+<br/>App de produtividade que reúne tarefas, hábitos, finanças, agenda e notas, com o Orq, um assistente de IA. Desenvolvi usando Claude Code e Antigravity como ferramentas, e cada mudança passa por mais de 580 testes automatizados no CI. Conecta com o Claude, sincroniza nos dois sentidos com o Google Agenda e funciona sem internet.
+<br/><sub>JavaScript · Cloudflare Workers · PWA · testes de unidade e de ponta a ponta no GitHub Actions</sub>
 
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-pt.svg" height="34" alt="Abrir o OrqSpace"/></a></p>
 
@@ -75,14 +75,13 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 <img src="assets/stack/github-actions.svg" height="40" alt="GitHub Actions"/>
 </p>
 
-**IA** · no produto e no jeito de desenvolver
+**IA** · nos produtos e nas ferramentas de desenvolvimento
 
 <p>
 <img src="assets/stack/workers-ai.svg" height="40" alt="Workers AI"/>
 <img src="assets/stack/apis-de-llm.svg" height="40" alt="APIs de LLM"/>
 <img src="assets/stack/claude-code.svg" height="40" alt="Claude Code"/>
 <img src="assets/stack/antigravity.svg" height="40" alt="Antigravity"/>
-<img src="assets/stack/agentes-de-codigo.svg" height="40" alt="Agentes de código"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>

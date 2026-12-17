@@ -42,8 +42,8 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 <p><a href="https://ryanlucascardoso.pages.dev/en/erp/"><img src="assets/buttons/screens-en.svg" height="34" alt="See the case study"/></a></p>
 
 **OrqSpace** · personal project, in production
-<br/>A productivity app that brings tasks, habits, finances, calendar and notes together, with Orq, an AI assistant. Built with AI coding agents. It connects to Claude, syncs both ways with Google Calendar and works offline, with more than 580 automated tests.
-<br/><sub>JavaScript · Cloudflare Workers · PWA · built with Claude Code and Antigravity</sub>
+<br/>A productivity app that brings tasks, habits, finances, calendar and notes together, with Orq, an AI assistant. I built it using Claude Code and Antigravity as tools, and every change goes through more than 580 automated tests in CI. It connects to Claude, syncs both ways with Google Calendar and works offline.
+<br/><sub>JavaScript · Cloudflare Workers · PWA · unit and end-to-end tests on GitHub Actions</sub>
 
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-en.svg" height="34" alt="Open OrqSpace"/></a></p>
 
@@ -75,14 +75,13 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 <img src="assets/stack/github-actions.svg" height="40" alt="GitHub Actions"/>
 </p>
 
-**AI** · in the product and in how I build
+**AI** · in the products and in my development tools
 
 <p>
 <img src="assets/stack/workers-ai.svg" height="40" alt="Workers AI"/>
 <img src="assets/stack/llm-apis.svg" height="40" alt="LLM APIs"/>
 <img src="assets/stack/claude-code.svg" height="40" alt="Claude Code"/>
 <img src="assets/stack/antigravity.svg" height="40" alt="Antigravity"/>
-<img src="assets/stack/coding-agents.svg" height="40" alt="Coding agents"/>
 </p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
