@@ -42,8 +42,8 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 <p><a href="https://ryanlucascardoso.pages.dev/erp/"><img src="assets/buttons/screens-pt.svg" height="34" alt="Ver o estudo de caso"/></a></p>
 
 **OrqSpace** · projeto pessoal, em produção
-<br/>App de produtividade que reúne tarefas, hábitos, finanças, agenda e notas, com o Orq, um assistente de IA. Desenvolvi usando Claude Code e Antigravity como ferramentas, e cada mudança passa por mais de 580 testes automatizados no CI. Conecta com o Claude, sincroniza nos dois sentidos com o Google Agenda e funciona sem internet.
-<br/><sub>JavaScript · Cloudflare Workers · PWA · testes de unidade e de ponta a ponta no GitHub Actions</sub>
+<br/>App de produtividade que reúne tarefas, hábitos, finanças, agenda e notas, com o Orq, um assistente de IA. Desenvolvi usando Claude Code e Antigravity como ferramentas, e cada mudança passa por mais de 850 testes automatizados no CI. Conecta com o Claude, sincroniza nos dois sentidos com o Google Agenda e o Notion e funciona sem internet. Roda no navegador e tem versões para Android e Windows.
+<br/><sub>JavaScript · Cloudflare Workers · PWA · Capacitor · testes de unidade e de ponta a ponta no GitHub Actions</sub>
 
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-pt.svg" height="34" alt="Abrir o OrqSpace"/></a></p>
 

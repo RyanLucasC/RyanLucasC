@@ -42,8 +42,8 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 <p><a href="https://ryanlucascardoso.pages.dev/en/erp/"><img src="assets/buttons/screens-en.svg" height="34" alt="See the case study"/></a></p>
 
 **OrqSpace** · personal project, in production
-<br/>A productivity app that brings tasks, habits, finances, calendar and notes together, with Orq, an AI assistant. I built it using Claude Code and Antigravity as tools, and every change goes through more than 580 automated tests in CI. It connects to Claude, syncs both ways with Google Calendar and works offline.
-<br/><sub>JavaScript · Cloudflare Workers · PWA · unit and end-to-end tests on GitHub Actions</sub>
+<br/>A productivity app that brings tasks, habits, finances, calendar and notes together, with Orq, an AI assistant. I built it using Claude Code and Antigravity as tools, and every change goes through more than 850 automated tests in CI. It connects to Claude, syncs both ways with Google Calendar and Notion, and works offline. It runs in the browser and has versions for Android and Windows.
+<br/><sub>JavaScript · Cloudflare Workers · PWA · Capacitor · unit and end-to-end tests on GitHub Actions</sub>
 
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-en.svg" height="34" alt="Open OrqSpace"/></a></p>
 
