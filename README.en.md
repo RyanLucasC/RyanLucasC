@@ -47,6 +47,12 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-en.svg" height="34" alt="Open OrqSpace"/></a></p>
 
+**FanSentry** · personal open source project
+<br/>The fans of my Dell G15 have gotten stuck before, and the laptop shut down from heat. I built a lightweight Windows monitor that shows temperature and fan speed and warns when the CPU fan does not respond. It never changes the fan speed, uses no internet and installs no driver. I wrote it in Rust, using Claude Code as a tool, with more than 130 automated tests.
+<br/><sub>Rust · Slint · Windows API · tests on GitHub Actions</sub>
+
+<p><a href="https://github.com/RyanLucasC/FanSentry"><img src="assets/buttons/code-en.svg" height="34" alt="See the code"/></a></p>
+
 **This portfolio** · resume as code
 <br/>Bilingual website and one-page PDF resume generated from a single data file; the build blocks publishing if it finds sensitive data. It includes Vega, an AI assistant that answers questions about my resume. Strict CSP, and all content works even without JavaScript.
 <br/><sub>Astro · Tailwind CSS · Cloudflare · Workers AI</sub>

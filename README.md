@@ -47,6 +47,12 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-pt.svg" height="34" alt="Abrir o OrqSpace"/></a></p>
 
+**FanSentry** · projeto pessoal, de código aberto
+<br/>As ventoinhas do meu Dell G15 já travaram, e o notebook desligou por calor. Criei um monitor leve para Windows que mostra temperatura e rotação e avisa quando a ventoinha do processador não responde. Nunca muda a rotação das ventoinhas, não usa internet e não instala driver. Desenvolvi em Rust, usando Claude Code como ferramenta, com mais de 130 testes automatizados.
+<br/><sub>Rust · Slint · Windows API · testes no GitHub Actions</sub>
+
+<p><a href="https://github.com/RyanLucasC/FanSentry"><img src="assets/buttons/code-pt.svg" height="34" alt="Ver o código"/></a></p>
+
 **Este portfólio** · resume as code
 <br/>Site bilíngue e currículo em PDF de uma página, gerados a partir de um único arquivo de dados; o build bloqueia a publicação se encontrar dado sensível. Inclui a Vega, assistente com IA que responde sobre o meu currículo. CSP rígida e conteúdo que funciona mesmo sem JavaScript.
 <br/><sub>Astro · Tailwind CSS · Cloudflare · Workers AI</sub>
