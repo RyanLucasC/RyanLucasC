@@ -50,7 +50,9 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-en.svg" height="34" alt="Open OrqSpace"/></a></p>
 
 **FanSentry** · personal open source project
-<br/>The fans of my Dell G15 have gotten stuck before, and the laptop shut down from heat. I built a lightweight Windows monitor that shows temperature and fan speed and warns when the CPU fan does not respond. It never changes the fan speed, uses no internet and installs no driver. I wrote it in Rust, using Claude Code as a tool, with more than 130 automated tests.
+<br/>Dell's official program for gaming laptops, Alienware Command Center, is heavy for people who only want to follow temperature and fans. FanSentry is a lightweight Windows alternative that also controls the keyboard light and warns when the CPU fan does not respond.
+<br/>**Process:** I started by analyzing Dell's program and setting safety rules, because a mistake in fan control can overheat the laptop. I built a simulated laptop to test failures without risk, then validated on the real device. I wrote it in Rust, using Claude Code as a tool.
+<br/>**Result:** 4 MB of memory in the background, against at least 340 MB for Dell's program on the same laptop, and 16 MB on disk, against 1.1 GB.
 <br/><sub>Rust · Slint · Windows API · tests on GitHub Actions</sub>
 
 <p><a href="https://github.com/RyanLucasC/FanSentry"><img src="assets/buttons/code-en.svg" height="34" alt="See the code"/></a></p>

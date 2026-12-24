@@ -50,7 +50,9 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-pt.svg" height="34" alt="Abrir o OrqSpace"/></a></p>
 
 **FanSentry** · projeto pessoal, de código aberto
-<br/>As ventoinhas do meu Dell G15 já travaram, e o notebook desligou por calor. Criei um monitor leve para Windows que mostra temperatura e rotação e avisa quando a ventoinha do processador não responde. Nunca muda a rotação das ventoinhas, não usa internet e não instala driver. Desenvolvi em Rust, usando Claude Code como ferramenta, com mais de 130 testes automatizados.
+<br/>O programa oficial da Dell para notebooks gamer, o Alienware Command Center, é pesado para quem só quer acompanhar temperatura e ventoinhas. O FanSentry é uma alternativa leve para Windows, que também controla a luz do teclado e avisa quando a ventoinha do processador não responde.
+<br/>**Processo:** comecei analisando o programa da Dell e definindo regras de segurança, porque um erro no controle das ventoinhas pode superaquecer o notebook. Criei um notebook simulado para testar falhas sem risco e depois validei no aparelho real. Desenvolvi em Rust, usando Claude Code como ferramenta.
+<br/>**Resultado:** 4 MB de memória em segundo plano, contra pelo menos 340 MB do programa da Dell no mesmo notebook, e 16 MB em disco, contra 1,1 GB.
 <br/><sub>Rust · Slint · Windows API · testes no GitHub Actions</sub>
 
 <p><a href="https://github.com/RyanLucasC/FanSentry"><img src="assets/buttons/code-pt.svg" height="34" alt="Ver o código"/></a></p>
