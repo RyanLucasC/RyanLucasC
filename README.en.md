@@ -44,7 +44,7 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 **OrqSpace** · personal project, in production
 <br/>Tasks, calendar, habits and spending usually live in separate apps, and typing in every purchase gets tiring. OrqSpace brings it all into one dashboard: on Android, it reads the bank notification and logs the purchase by itself, and the assistant warns you before a bill is due.
 <br/>**Process:** I started by writing down the architecture, the API and the security rules, then delivered in stages, using Claude Code and Antigravity as tools. To keep the server at zero cost, syncs go into a queue that respects the free plan limits. Offline, edits wait on the device and, if there is a conflict, the person chooses the version.
-<br/>**Result:** in production in the browser, on Android and on Windows, with more than 850 automated tests on every change.
+<br/>**Result:** in production in the browser, on Android and on Windows, with card purchases logged without typing.
 <br/><sub>JavaScript · Cloudflare Workers · PWA · Capacitor · unit and end-to-end tests on GitHub Actions</sub>
 
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-en.svg" height="34" alt="Open OrqSpace"/></a></p>

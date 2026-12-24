@@ -44,7 +44,7 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 **OrqSpace** · projeto pessoal, em produção
 <br/>Tarefas, agenda, hábitos e gastos costumam ficar em apps separados, e anotar cada compra à mão cansa. O OrqSpace junta tudo num painel: no Android, lê o aviso do banco e lança a compra sozinho, e o assistente avisa antes de uma conta vencer.
 <br/>**Processo:** comecei definindo por escrito a arquitetura, a API e as regras de segurança, e entreguei em etapas, com Claude Code e Antigravity como ferramentas. Para manter o servidor a custo zero, as sincronizações entram numa fila que respeita os limites do plano gratuito. Sem internet, as edições esperam no aparelho e, se houver conflito, a pessoa escolhe a versão.
-<br/>**Resultado:** em produção no navegador, no Android e no Windows, com mais de 850 testes automatizados a cada mudança.
+<br/>**Resultado:** em produção no navegador, no Android e no Windows, com as compras do cartão lançadas sem digitar.
 <br/><sub>JavaScript · Cloudflare Workers · PWA · Capacitor · testes de unidade e de ponta a ponta no GitHub Actions</sub>
 
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-pt.svg" height="34" alt="Abrir o OrqSpace"/></a></p>
