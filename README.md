@@ -38,7 +38,7 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 <br/>A transportadora controlava viagens, custos e fretes da frota em planilhas, papel e WhatsApp. Desenvolvi e coloquei em produção o sistema que substituiu tudo isso: o gestor acompanha a operação num painel e os motoristas lançam os dados pelo celular, mesmo sem sinal.
 <br/>**Processo:** entreguei uma parte de cada vez e corrigi o que só apareceu no uso real. A média de diesel saía pela metade porque o KM cobria só a ida; a conta passou a usar o hodômetro do caminhão. E, se o app reinicia na hora da foto, o motorista não perde mais o que digitou.
 <br/>**Resultado:** o fechamento do financeiro caiu de 8 para 3 horas, ou seja, 62,5% menos tempo.
-<br/><sub>Python · FastAPI · SQLite · JavaScript · Tailwind CSS · testes com pytest e Playwright no GitHub Actions · Linux com nginx</sub>
+<br/><sub>Python · FastAPI · SQLite · JavaScript · Tailwind CSS · testes com pytest no GitHub Actions e testes de tela com Playwright · Linux com nginx</sub>
 
 <p><a href="https://ryanlucascardoso.pages.dev/erp/"><img src="assets/buttons/screens-pt.svg" height="34" alt="Ver o estudo de caso"/></a></p>
 
