@@ -36,7 +36,7 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 
 **Logistics ERP** · in production at RR Transportes e Terraplanagem
 <br/>The trucking company tracked trips, costs and freight in spreadsheets, paper and WhatsApp. I built and put into production the system that replaced all of it: the manager follows the operation on a dashboard and drivers log data from their phones, even without signal.
-<br/>**Process:** I delivered one part at a time, using Claude Code as a tool, and fixed what only real use revealed. Average fuel economy came out at half because mileage covered only the outbound leg; the calculation now uses the truck's odometer. And if the app restarts while taking a photo, drivers no longer lose what they typed.
+<br/>**Process:** I delivered one part at a time and fixed what only real use revealed. Average fuel economy came out at half because mileage covered only the outbound leg; the calculation now uses the truck's odometer. And if the app restarts while taking a photo, drivers no longer lose what they typed.
 <br/>**Outcome:** closing the books dropped from 8 to 3 hours, or 62.5% less time.
 <br/><sub>Python · FastAPI · SQLite · JavaScript · Tailwind CSS · tests with pytest and Playwright on GitHub Actions · Linux with nginx</sub>
 
@@ -44,7 +44,7 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 
 **OrqSpace** · personal project, in production
 <br/>Tasks, calendar, habits and spending usually live in separate apps, and typing in every purchase gets tiring. OrqSpace brings it all into one dashboard: on Android, it reads the bank notification and logs the purchase by itself, and the assistant warns you before a bill is due.
-<br/>**Process:** I started by writing down the architecture, the API and the security rules, then delivered in stages, using Claude Code and Antigravity as tools. To keep the server at zero cost, syncs go into a queue that respects the free plan limits. Offline, edits wait on the device and, if there is a conflict, the person chooses the version.
+<br/>**Process:** I started by writing down the architecture, the API and the security rules, then delivered in stages. To keep the server at zero cost, syncs go into a queue that respects the free plan limits. Offline, edits wait on the device and, if there is a conflict, the person chooses the version.
 <br/>**Result:** in production in the browser, on Android and on Windows, with card purchases logged without typing.
 <br/><sub>JavaScript · Cloudflare Workers · PWA · Capacitor · unit and end-to-end tests on GitHub Actions</sub>
 
@@ -52,7 +52,7 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 
 **FanSentry** · personal open source project
 <br/>Dell's official program for gaming laptops, Alienware Command Center, is heavy for people who only want to follow temperature and fans. FanSentry is a lightweight Windows alternative that also controls the keyboard light and warns when the CPU fan does not respond.
-<br/>**Process:** I started by analyzing Dell's program and setting safety rules, because a mistake in fan control can overheat the laptop. I built a simulated laptop to test failures without risk, then validated on the real device. I wrote it in Rust, using Claude Code as a tool.
+<br/>**Process:** I started by analyzing Dell's program and setting safety rules, because a mistake in fan control can overheat the laptop. I built a simulated laptop to test failures without risk, then validated on the real device. I wrote it in Rust.
 <br/>**Result:** 4 MB of memory in the background, against at least 340 MB for Dell's program on the same laptop, and 16 MB on disk, against 1.1 GB.
 <br/><sub>Rust · Slint · Windows API · tests on GitHub Actions</sub>
 

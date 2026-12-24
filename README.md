@@ -36,7 +36,7 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 
 **ERP Logístico** · em produção na RR Transportes e Terraplanagem
 <br/>A transportadora controlava viagens, custos e fretes da frota em planilhas, papel e WhatsApp. Desenvolvi e coloquei em produção o sistema que substituiu tudo isso: o gestor acompanha a operação num painel e os motoristas lançam os dados pelo celular, mesmo sem sinal.
-<br/>**Processo:** entreguei uma parte de cada vez, com Claude Code como ferramenta, e corrigi o que só apareceu no uso real. A média de diesel saía pela metade porque o KM cobria só a ida; a conta passou a usar o hodômetro do caminhão. E, se o app reinicia na hora da foto, o motorista não perde mais o que digitou.
+<br/>**Processo:** entreguei uma parte de cada vez e corrigi o que só apareceu no uso real. A média de diesel saía pela metade porque o KM cobria só a ida; a conta passou a usar o hodômetro do caminhão. E, se o app reinicia na hora da foto, o motorista não perde mais o que digitou.
 <br/>**Resultado:** o fechamento do financeiro caiu de 8 para 3 horas, ou seja, 62,5% menos tempo.
 <br/><sub>Python · FastAPI · SQLite · JavaScript · Tailwind CSS · testes com pytest e Playwright no GitHub Actions · Linux com nginx</sub>
 
@@ -44,7 +44,7 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 
 **OrqSpace** · projeto pessoal, em produção
 <br/>Tarefas, agenda, hábitos e gastos costumam ficar em apps separados, e anotar cada compra à mão cansa. O OrqSpace junta tudo num painel: no Android, lê o aviso do banco e lança a compra sozinho, e o assistente avisa antes de uma conta vencer.
-<br/>**Processo:** comecei definindo por escrito a arquitetura, a API e as regras de segurança, e entreguei em etapas, com Claude Code e Antigravity como ferramentas. Para manter o servidor a custo zero, as sincronizações entram numa fila que respeita os limites do plano gratuito. Sem internet, as edições esperam no aparelho e, se houver conflito, a pessoa escolhe a versão.
+<br/>**Processo:** comecei definindo por escrito a arquitetura, a API e as regras de segurança, e entreguei em etapas. Para manter o servidor a custo zero, as sincronizações entram numa fila que respeita os limites do plano gratuito. Sem internet, as edições esperam no aparelho e, se houver conflito, a pessoa escolhe a versão.
 <br/>**Resultado:** em produção no navegador, no Android e no Windows, com as compras do cartão lançadas sem digitar.
 <br/><sub>JavaScript · Cloudflare Workers · PWA · Capacitor · testes de unidade e de ponta a ponta no GitHub Actions</sub>
 
@@ -52,7 +52,7 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 
 **FanSentry** · projeto pessoal, de código aberto
 <br/>O programa oficial da Dell para notebooks gamer, o Alienware Command Center, é pesado para quem só quer acompanhar temperatura e ventoinhas. O FanSentry é uma alternativa leve para Windows, que também controla a luz do teclado e avisa quando a ventoinha do processador não responde.
-<br/>**Processo:** comecei analisando o programa da Dell e definindo regras de segurança, porque um erro no controle das ventoinhas pode superaquecer o notebook. Criei um notebook simulado para testar falhas sem risco e depois validei no aparelho real. Desenvolvi em Rust, usando Claude Code como ferramenta.
+<br/>**Processo:** comecei analisando o programa da Dell e definindo regras de segurança, porque um erro no controle das ventoinhas pode superaquecer o notebook. Criei um notebook simulado para testar falhas sem risco e depois validei no aparelho real. Desenvolvi em Rust.
 <br/>**Resultado:** 4 MB de memória em segundo plano, contra pelo menos 340 MB do programa da Dell no mesmo notebook, e 16 MB em disco, contra 1,1 GB.
 <br/><sub>Rust · Slint · Windows API · testes no GitHub Actions</sub>
 
