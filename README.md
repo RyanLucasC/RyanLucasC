@@ -59,7 +59,9 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 <p><a href="https://github.com/RyanLucasC/FanSentry"><img src="assets/buttons/code-pt.svg" height="34" alt="Ver o código"/></a></p>
 
 **Este portfólio** · resume as code
-<br/>Site bilíngue e currículo em PDF de uma página, gerados a partir de um único arquivo de dados; o build bloqueia a publicação se encontrar dado sensível. Inclui a Vega, assistente com IA que responde sobre o meu currículo. CSP rígida e conteúdo que funciona mesmo sem JavaScript.
+<br/>Site, currículo e versão em inglês costumam ser atualizados à mão, em lugares separados, e logo passam a se contradizer. Aqui, o conteúdo fica num arquivo de dados por idioma, e dele saem o site e o PDF. A Vega, assistente com IA, responde com base no mesmo currículo.
+<br/>**Processo:** comecei pelos dados e pelas regras que bloqueiam a publicação se algo faltar em um idioma ou parecer sensível. Quando a Vega entrou, corrigi uma falha na publicação e respostas que vinham em branco; hoje um segundo modelo fica de reserva.
+<br/>**Resultado:** site e PDF publicados juntos a cada mudança, com nota 100 no Lighthouse em desempenho, acessibilidade, boas práticas e SEO.
 <br/><sub>Astro · Tailwind CSS · Cloudflare · Workers AI</sub>
 
 <p><a href="https://ryanlucascardoso.pages.dev"><img src="assets/buttons/site-pt.svg" height="34" alt="Ver o site"/></a> <a href="https://github.com/RyanLucasC/ryanlucas-portfolio"><img src="assets/buttons/code-pt.svg" height="34" alt="Ver o código"/></a></p>

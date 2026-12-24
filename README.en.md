@@ -59,7 +59,9 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 <p><a href="https://github.com/RyanLucasC/FanSentry"><img src="assets/buttons/code-en.svg" height="34" alt="See the code"/></a></p>
 
 **This portfolio** · resume as code
-<br/>Bilingual website and one-page PDF resume generated from a single data file; the build blocks publishing if it finds sensitive data. It includes Vega, an AI assistant that answers questions about my resume. Strict CSP, and all content works even without JavaScript.
+<br/>A website, a resume and their translations are usually updated by hand, in separate places, and soon start to contradict each other. Here, the content lives in one data file per language, and both the site and the PDF come from it. Vega, an AI assistant, answers from the same resume.
+<br/>**Process:** I started with the data and the rules that block publishing if something is missing in one language or looks sensitive. When Vega came in, I fixed a failed deploy and answers that came back blank; a second model now stands by as backup.
+<br/>**Result:** site and PDF published together on every change, scoring 100 on Lighthouse for performance, accessibility, best practices and SEO.
 <br/><sub>Astro · Tailwind CSS · Cloudflare · Workers AI</sub>
 
 <p><a href="https://ryanlucascardoso.pages.dev/en/"><img src="assets/buttons/site-en.svg" height="34" alt="Visit the site"/></a> <a href="https://github.com/RyanLucasC/ryanlucas-portfolio"><img src="assets/buttons/code-en.svg" height="34" alt="See the code"/></a></p>
