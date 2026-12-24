@@ -36,6 +36,7 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 
 **Logistics ERP** · in production at RR Transportes e Terraplanagem
 <br/>The trucking company tracked trips, costs and freight in spreadsheets, paper and WhatsApp. I built and put into production the system that replaced all of it: the manager follows the operation on a dashboard and drivers log data from their phones, even without signal.
+<br/>**Process:** I delivered one part at a time, using Claude Code as a tool, and fixed what only real use revealed. Average fuel economy came out at half because mileage covered only the outbound leg; the calculation now uses the truck's odometer. And if the app restarts while taking a photo, drivers no longer lose what they typed.
 <br/>**Outcome:** closing the books dropped from 8 to 3 hours, or 62.5% less time.
 <br/><sub>Python · FastAPI · SQLite · JavaScript · Tailwind CSS · tests with pytest and Playwright on GitHub Actions · Linux with nginx</sub>
 
