@@ -108,6 +108,8 @@ BUTTONS = {
     "code-en": ("See the code", False, "external"),
     "orqspace-pt": ("Abrir o OrqSpace", False, "external"),
     "orqspace-en": ("Open OrqSpace", False, "external"),
+    "travessia-pt": ("Ver as telas", False, "external"),
+    "travessia-en": ("See the screens", False, "external"),
 }
 
 

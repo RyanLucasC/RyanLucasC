@@ -51,12 +51,20 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 <p><a href="https://orqspace.ryanlucas-cardoso.workers.dev"><img src="assets/buttons/orqspace-pt.svg" height="34" alt="Abrir o OrqSpace"/></a></p>
 
 **FanSentry** · projeto pessoal, de código aberto
-<br/>O programa oficial da Dell para notebooks gamer, o Alienware Command Center, é pesado para quem só quer acompanhar temperatura e ventoinhas. O FanSentry é uma alternativa leve para Windows, que também controla a luz do teclado e avisa quando a ventoinha do processador não responde.
+<br/>O programa oficial da Dell para notebooks gamer, o Alienware Command Center, é pesado para quem só quer acompanhar temperatura e ventoinhas. O FanSentry é uma alternativa leve para Windows, que também troca o modo das ventoinhas no Dell G15 5515, controla a luz do teclado e avisa quando a ventoinha do processador não responde.
 <br/>**Processo:** comecei analisando o programa da Dell e definindo regras de segurança, porque um erro no controle das ventoinhas pode superaquecer o notebook. Criei um notebook simulado para testar falhas sem risco e depois validei no aparelho real. Desenvolvi em Rust.
-<br/>**Resultado:** 4 MB de memória em segundo plano, contra pelo menos 340 MB do programa da Dell no mesmo notebook, e 16 MB em disco, contra 1,1 GB.
+<br/>**Resultado:** 6 MB de memória em segundo plano, contra pelo menos 340 MB do programa da Dell no mesmo notebook, e 17 MB em disco, contra 1,1 GB.
 <br/><sub>Rust · Slint · Windows API · testes no GitHub Actions</sub>
 
 <p><a href="https://github.com/RyanLucasC/FanSentry"><img src="assets/buttons/code-pt.svg" height="34" alt="Ver o código"/></a></p>
+
+**Travessia** · projeto pessoal, para o meu próprio estudo
+<br/>Meus planos de estudo estavam espalhados em documentos, notas e conversas, e faltava responder rápido a uma pergunta: qual é o próximo passo? O Travessia junta tudo em uma sequência, com simulados e perguntas de revisão, no computador e no celular, mesmo sem internet.
+<br/>**Processo:** comecei comparando planners, roadmaps e apps de revisão, e decidi guardar só a ordem do estudo, sem prazos. Mudar um plano em dois aparelhos podia desfazer o que já estava concluído; agora vale a mudança mais nova de cada item. Uma IA conectada ajusta os planos pelo chat, e tudo o que ela faz pode ser desfeito.
+<br/>**Resultado:** em produção, com 76 simulados, 2.605 questões e 1.675 perguntas de revisão. As questões foram escritas com IA, trazem o link de uma fonte e passam por um validador.
+<br/><sub>JavaScript · PWA · Cloudflare · MCP · testes de unidade e de tela</sub>
+
+<p><a href="https://ryanlucascardoso.pages.dev/#projeto-travessia"><img src="assets/buttons/travessia-pt.svg" height="34" alt="Ver as telas do Travessia"/></a></p>
 
 **Este portfólio** · resume as code
 <br/>Site, currículo e versão em inglês costumam ser atualizados à mão, em lugares separados, e logo passam a se contradizer. Aqui, o conteúdo fica num arquivo de dados por idioma, e dele saem o site e o PDF. A Vega, assistente com IA, responde com base no mesmo currículo.
