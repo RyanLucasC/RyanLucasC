@@ -60,7 +60,7 @@ Software Engineering student at UEM (State University of Maringá, Brazil), focu
 
 **Travessia** · personal project, for my own studies
 <br/>My study plans were scattered across documents, notes and chats, and one question had no quick answer: what is the next step? Travessia brings it all into one sequence, with practice exams and review questions, on desktop and on the phone, even offline.
-<br/>**Process:** I started by comparing planners, roadmaps and review apps, and decided to keep only the order of study, without deadlines. Changing a plan on two devices could undo what was already completed; now the newest change to each item wins. A connected AI adjusts the plans through chat, and everything it does can be undone.
+<br/>**Process:** I started by comparing planners, roadmaps and review apps, and decided to organize everything into a clear sequence, with the next step always in sight. Changing a plan on two devices could undo what was already completed; now the newest change to each item wins. A connected AI adjusts the plans through chat, and everything it does can be undone.
 <br/>**Result:** in production, with 76 practice exams, 2,605 questions and 1,675 review questions. The questions were written with AI, link to a source and go through a validator.
 <br/><sub>JavaScript · PWA · Cloudflare · MCP · unit and UI tests</sub>
 

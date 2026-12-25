@@ -60,7 +60,7 @@ Estudante de Engenharia de Software na UEM, com foco em **Engenharia de Dados**,
 
 **Travessia** · projeto pessoal, para o meu próprio estudo
 <br/>Meus planos de estudo estavam espalhados em documentos, notas e conversas, e faltava responder rápido a uma pergunta: qual é o próximo passo? O Travessia junta tudo em uma sequência, com simulados e perguntas de revisão, no computador e no celular, mesmo sem internet.
-<br/>**Processo:** comecei comparando planners, roadmaps e apps de revisão, e decidi guardar só a ordem do estudo, sem prazos. Mudar um plano em dois aparelhos podia desfazer o que já estava concluído; agora vale a mudança mais nova de cada item. Uma IA conectada ajusta os planos pelo chat, e tudo o que ela faz pode ser desfeito.
+<br/>**Processo:** comecei comparando planners, roadmaps e apps de revisão, e decidi organizar tudo em uma sequência clara, com o próximo passo sempre à vista. Mudar um plano em dois aparelhos podia desfazer o que já estava concluído; agora vale a mudança mais nova de cada item. Uma IA conectada ajusta os planos pelo chat, e tudo o que ela faz pode ser desfeito.
 <br/>**Resultado:** em produção, com 76 simulados, 2.605 questões e 1.675 perguntas de revisão. As questões foram escritas com IA, trazem o link de uma fonte e passam por um validador.
 <br/><sub>JavaScript · PWA · Cloudflare · MCP · testes de unidade e de tela</sub>
 
